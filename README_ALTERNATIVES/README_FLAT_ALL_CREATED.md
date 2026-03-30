@@ -74,6 +74,15 @@ A flat list view of all resources. Category: **All** | Sorted: by date created
 <td>A detailed blog post explaining the author's process for shipping a product with Claude Code, including CLAUDE.md files and other interesting resources.</td>
 </tr>
 <tr>
+<td><a href="https://github.com/anaypaul/claude-session-visualizer"><b>Claude Session Visualizer</b></a><br>by <a href="https://github.com/anaypaul">anaypaul</a></td>
+<td>Tooling</td>
+<td>General</td>
+<td>Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/anaypaul/claude-session-visualizer?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/anaypaul/claude-session-visualizer?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/anaypaul/claude-session-visualizer?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/anaypaul/claude-session-visualizer?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/anaypaul/claude-session-visualizer?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/anaypaul/claude-session-visualizer?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/anaypaul/claude-session-visualizer?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/anaypaul/claude-session-visualizer?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/anaypaul/claude-session-visualizer?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat"><b>Claude Code Chat</b></a><br>by <a href="https://github.com/andrepimenta">andrepimenta</a></td>
 <td>Tooling</td>
 <td>IDE Integrations</td>
@@ -1800,6 +1809,6 @@ A flat list view of all resources. Category: **All** | Sorted: by date created
 
 ---
 
-**Total Resources:** 195
+**Total Resources:** 196
 
-**Last Generated:** 2026-03-30
+**Last Generated:** 2026-03-29

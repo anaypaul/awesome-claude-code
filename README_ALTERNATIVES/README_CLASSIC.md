@@ -57,6 +57,17 @@ A well-designed desktop app that provides detailed observability into your Claud
 </details>
 <br>
 
+[`Claude Session Visualizer`](https://github.com/anaypaul/claude-session-visualizer) &nbsp; by &nbsp; [anaypaul](https://github.com/anaypaul)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for claude-session-visualizer](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-visualizer&username=anaypaul&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
 [`agnix`](https://github.com/agent-sh/agnix) &nbsp; by &nbsp; [agent-sh](https://github.com/agent-sh)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;Apache-2.0  
 A comprehensive linter for Claude Code agent files. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP, and more. Plugin for all major IDEs included, with auto-fixes.
 
@@ -845,6 +856,17 @@ Efficiently restore context from previous Claude Code sessions by analyzing sess
 <summary>📊 GitHub Stats</summary>
 
 ![GitHub Stats for claude-session-restore](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-restore&username=ZENG3LD&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+[`Claude Session Visualizer`](https://github.com/anaypaul/claude-session-visualizer) &nbsp; by &nbsp; [anaypaul](https://github.com/anaypaul)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for claude-session-visualizer](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-visualizer&username=anaypaul&all_stats=true&stats_only=true)
 
 </details>
 <br>

@@ -191,6 +191,10 @@
 _A well-designed desktop app that provides detailed observability into your Claude Code sessions by analyzing the session logs. Provides turn-based context data across numerous categories, compaction visualization, subagent execution trees, and custom notification triggers. Easy to install, and nice visual design._  
 ![GitHub Stats for claude-devtools](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-devtools&username=matt1398&all_stats=true&stats_only=true&hide_border=true&bg_color=00000000&icon_color=FF0000&text_color=FF0000)
 
+<a href="https://github.com/anaypaul/claude-session-visualizer"><img src="../assets/badge-claude-session-visualizer.svg" alt="Claude Session Visualizer"></a>  
+_Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging._  
+![GitHub Stats for claude-session-visualizer](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-visualizer&username=anaypaul&all_stats=true&stats_only=true&hide_border=true&bg_color=00000000&icon_color=FF0000&text_color=FF0000)
+
 <a href="https://github.com/agent-sh/agnix"><img src="../assets/badge-agnix.svg" alt="agnix"></a>  
 _A comprehensive linter for Claude Code agent files. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP, and more. Plugin for all major IDEs included, with auto-fixes._  
 ![GitHub Stats for agnix](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=agnix&username=agent-sh&all_stats=true&stats_only=true&hide_border=true&bg_color=00000000&icon_color=FF0000&text_color=FF0000)
@@ -1052,6 +1056,13 @@ _A webhook service that connects Claude Code to GitHub repositories, enabling AI
 <a href="https://github.com/ZENG3LD/claude-session-restore"><img src="../assets/badge-claude-session-restore.svg" alt="Claude Session Restore"></a>  
 _Efficiently restore context from previous Claude Code sessions by analyzing session files and git history. Features multi-factor data collection across numerous Claude Code capacities with time-based filtering. Uses tail-based parsing for efficient handling of large session files up to 2GB. Includes both a CLI tool for manual analysis and a Claude Code skill for automatic session restoration._  
 ![GitHub Stats for claude-session-restore](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-restore&username=ZENG3LD&all_stats=true&stats_only=true&hide_border=true&bg_color=00000000&icon_color=FF0000&text_color=FF0000)
+
+<div align="center"><img src="../assets/entry-separator-light-animated.svg" alt=""></div>
+
+
+<a href="https://github.com/anaypaul/claude-session-visualizer"><img src="../assets/badge-claude-session-visualizer.svg" alt="Claude Session Visualizer"></a>  
+_Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging._  
+![GitHub Stats for claude-session-visualizer](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-session-visualizer&username=anaypaul&all_stats=true&stats_only=true&hide_border=true&bg_color=00000000&icon_color=FF0000&text_color=FF0000)
 
 <div align="center"><img src="../assets/entry-separator-light-animated.svg" alt=""></div>
 
